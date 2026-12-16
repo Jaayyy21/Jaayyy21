@@ -19,7 +19,6 @@
 - 🏭 Freelance full-stack developer for **Ross Enterprises**, an industrial automation distributor. I built and shipped their site solo.
 - ⚡ I like building real-time, event-driven backends with Django Channels, Redis, WebSockets and PostgreSQL
 - 🤖 Right now I'm working on **local-first AI agents**: RAG, LangGraph and self-hosted LLMs on Ollama
-- 🧠 200+ LeetCode problems solved
 - 📍 Vadodara, India · 📫 **pateljayy21@gmail.com**
 
 ---
